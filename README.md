@@ -56,17 +56,6 @@ I'm a passionate Computer Engineering student who enjoys building projects, solv
 * Git & GitHub Best Practices
 
 ---
-
-## 📊 GitHub Stats
-
-<!-- Replace YOUR_USERNAME with your GitHub username -->
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight)
-
----
-
 ## 🎯 2026 Goals
 
 * Build 20+ JavaScript Projects
@@ -79,8 +68,7 @@ I'm a passionate Computer Engineering student who enjoys building projects, solv
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+* GitHub: https://github.com/NancyKhurana20
 
 ---
 
